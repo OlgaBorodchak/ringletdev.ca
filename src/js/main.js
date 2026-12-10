@@ -1,7 +1,7 @@
 import '../styles/main.css'
 
 import { initNavbar, revealPage } from './navbar.js'
-import { initContactForm } from './contact.js'
+import { initContactForm, initCopyEmail } from './contact.js'
 import {
   footerAnimation,
   bannerGlowAnimation,
@@ -15,6 +15,7 @@ import { initConsent } from './consent.js'
 initNavbar()
 revealPage()
 initContactForm()
+initCopyEmail()
 footerAnimation()
 bannerGlowAnimation()
 headlineRevealAnimation()

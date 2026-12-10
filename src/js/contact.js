@@ -94,3 +94,25 @@ export function initContactForm() {
     }
   });
 }
+export function initCopyEmail() {
+  document.querySelectorAll('.contact-copy').forEach((button) => {
+    const label = button.querySelector('.contact-copy-text');
+
+    button.addEventListener('click', async () => {
+      const email = button.dataset.copy;
+
+      try {
+        await navigator.clipboard.writeText(email);
+        label.textContent = 'Copied!';
+      } catch {
+        label.textContent = 'Copy failed';
+      }
+
+      button.classList.add('is-copied');
+      setTimeout(() => {
+        label.textContent = 'Copy';
+        button.classList.remove('is-copied');
+      }, 2000);
+    });
+  });
+}
