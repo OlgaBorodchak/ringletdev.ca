@@ -1,6 +1,6 @@
 import '../styles/main.css'
 
-import { initNavbar } from './navbar.js'
+import { initNavbar, revealPage } from './navbar.js'
 import { initContactForm } from './contact.js'
 import {
   footerAnimation,
@@ -13,6 +13,7 @@ import { switchTheme } from './switch.js'
 import { initConsent } from './consent.js'
 
 initNavbar()
+revealPage()
 initContactForm()
 footerAnimation()
 bannerGlowAnimation()

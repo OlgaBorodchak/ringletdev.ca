@@ -33,3 +33,14 @@ export function initNavbar() {
     }
   })
 }
+
+export function revealPage() {
+  const root = document.documentElement
+  const id = decodeURIComponent(window.location.hash.slice(1))
+  const target = id && document.getElementById(id)
+
+  document.fonts.ready.then(() => {
+    if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' })
+    requestAnimationFrame(() => root.classList.remove('is-loading'))
+  })
+}
