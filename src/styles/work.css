@@ -157,6 +157,11 @@
   color: var(--color-text-disabled);
 }
 
+.practice-more {
+  display: inline-block;
+  margin-top: var(--space-5);
+}
+
 @media (max-width: 768px) {
   .project-row {
     grid-template-columns: 32px 1fr auto;
