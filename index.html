@@ -12,12 +12,18 @@
     } catch {
       document.documentElement.dataset.theme = 'dark'
     }
-    document.documentElement.classList.add('is-loading')
-    setTimeout(() => document.documentElement.classList.remove('is-loading'), 2000)
+    if (location.hash) {
+      document.documentElement.classList.add('is-loading')
+      setTimeout(() => document.documentElement.classList.remove('is-loading'), 2000)
+    }
   </script>
   <style>
     .is-loading body { opacity: 0; }
     body { transition: opacity 0.3s ease; }
+    @media (prefers-reduced-motion: no-preference) {
+      main { animation: page-in 0.3s ease both; }
+      @keyframes page-in { from { opacity: 0.01; } }
+    }
   </style>
   <meta name="description" content="Olga is a front-end web developer based in Toronto, Canada, available for freelance projects. Specializing in modern, accessible, performant websites.">
   <meta name="author" content="Olga · ringletdev">
