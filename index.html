@@ -12,7 +12,13 @@
     } catch {
       document.documentElement.dataset.theme = 'dark'
     }
+    document.documentElement.classList.add('is-loading')
+    setTimeout(() => document.documentElement.classList.remove('is-loading'), 2000)
   </script>
+  <style>
+    .is-loading body { opacity: 0; }
+    body { transition: opacity 0.3s ease; }
+  </style>
   <meta name="description" content="Olga is a front-end web developer based in Toronto, Canada, available for freelance projects. Specializing in modern, accessible, performant websites.">
   <meta name="author" content="Olga · ringletdev">
   <link rel="canonical" href="https://ringletdev.ca/">
@@ -53,15 +59,15 @@
     gtag('js', new Date());
     gtag('config', 'G-QWJ9SG5DZY');
   </script>
-  <script type="module" crossorigin src="/assets/index-BuHRpH5L.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DnAJN2Rt.css">
+  <script type="module" crossorigin src="/assets/main-9jDwK-_h.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-C1Zb2m1s.css">
 </head>
 <body>
   <header>
     <nav class="nav container">
       <a href="/" class="nav-logo" aria-label="ringletdev home">
-        <img class="logo-for-dark" src="/assets/logo-icon-white-BxJK92M9.png" alt="">
-        <img class="logo-for-light" src="/assets/logo-icon-black-CLOnWGpM.png" alt="">
+        <img class="logo-for-dark" src="/assets/logo-icon-white-BxJK92M9.png" alt="" width="196" height="176">
+        <img class="logo-for-light" src="/assets/logo-icon-black-CLOnWGpM.png" alt="" width="196" height="176">
         <span class="logo-text">ringlet<span class="logo-accent">dev</span></span>
       </a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
@@ -70,10 +76,10 @@
         <span class="bar bar-bottom"></span>
       </button>
       <ul class="nav-list">
-        <li><a href="#services" class="nav-link">Services</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#work" class="nav-link">Work</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="/services" class="nav-link">Services</a></li>
         <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
         <li>
           <label class="switch">
@@ -133,82 +139,6 @@
           <div class="banner-stat">
             <p class="banner-stat-value">Based in Toronto</p>
             <p class="banner-stat-label">Collaborating globally (EST & beyond)</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="services" class="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="services-header">
-          <div>
-            <div class="section-eyebrow">
-              <span class="section-eyebrow-dot" aria-hidden="true"></span>
-              <span class="section-eyebrow-text">Services</span>
-            </div>
-            <h2 id="services-heading" class="section-heading fade-in-left">
-              Websites for <span class="accent-text">small businesses</span>
-            </h2>
-          </div>
-          <p class="services-lead">
-            Turning your ideas and Figma designs into fast, accessible websites.
-          </p>
-        </div>
-        <ul class="services-grid">
-          <li class="service-card service-card-featured">
-            <p class="service-num">01 / Website for your business</p>
-            <h3 class="service-title">From your idea or Figma design to a <span class="accent-text">live site</span></h3>
-            <p class="service-desc">Landing pages and small business websites, built by hand and ready to grow.</p>
-            <ul class="service-features">
-              <li>Responsive, mobile-first layout</li>
-              <li>Contact forms and basic SEO</li>
-              <li>Smooth animations with GSAP</li>
-              <li>Domain and hosting setup</li>
-            </ul>
-            <div class="service-footer">
-              <a href="#contact" class="btn btn-primary">Start a project</a>
-            </div>
-          </li>
-          <li class="service-card">
-            <p class="service-num">02 / Figma to code</p>
-            <h3 class="service-title">You design, <span class="accent-text">I build</span></h3>
-            <p class="service-desc">Clean, accessible HTML, CSS and JavaScript that matches your Figma file. For designers and agencies.</p>
-            <ul class="service-tags">
-              <li>Pixel-perfect</li>
-              <li>Semantic HTML</li>
-              <li>Responsive</li>
-            </ul>
-            <div class="service-footer">
-              <a href="#contact" class="service-link">Send me your design</a>
-            </div>
-          </li>
-          <li class="service-card service-card-dark">
-            <p class="service-num">03 / Website check-up</p>
-            <h3 class="service-title">Speed, accessibility and <span class="accent-text">mobile fixes</span></h3>
-            <p class="service-desc">For hand-coded websites.</p>
-            <ul class="service-features">
-              <li>Lighthouse review</li>
-              <li>Contrast, keyboard and screen-reader fixes</li>
-            </ul>
-            <p class="service-score">
-              <span class="service-score-value">100</span>
-              <span class="service-score-label">Lighthouse accessibility on this site</span>
-            </p>
-            <div class="service-footer">
-              <a href="#contact" class="service-link">Request a check-up</a>
-            </div>
-          </li>
-        </ul>
-        <div class="services-why">
-          <h3 class="services-why-title">Why work <span class="accent-text">with me</span></h3>
-          <ol class="services-why-list">
-            <li>Direct contact with your developer</li>
-            <li>Clear updates at every step</li>
-            <li>Clean, accessible code</li>
-            <li>Free fixes for 2 weeks after launch</li>
-          </ol>
-          <div class="services-cta">
-            <p class="services-note">Every project is different. Tell me about yours, and I'll send you a quote within 2 business days.</p>
-            <a href="#contact" class="btn btn-ghost">Let's talk</a>
           </div>
         </div>
       </div>
@@ -473,8 +403,8 @@
   <footer class="footer">
     <div class="container footer-wrap">
       <a href="/" class="footer-logo" aria-label="ringletdev home">
-        <img class="footer-logo-dark" src="/assets/logo-icon-white-BxJK92M9.png" alt="">
-        <img class="footer-logo-light" src="/assets/logo-icon-black-CLOnWGpM.png" alt="">
+        <img class="footer-logo-dark" src="/assets/logo-icon-white-BxJK92M9.png" alt="" width="196" height="176">
+        <img class="footer-logo-light" src="/assets/logo-icon-black-CLOnWGpM.png" alt="" width="196" height="176">
         <span class="logo-text">ringlet<span class="logo-accent">dev</span></span>
       </a>
       <div class="footer-meta">
