@@ -8,7 +8,7 @@
 
 .ringlet-path {
   fill: none;
-  stroke: var(--color-accent);
+  stroke: color-mix(in srgb, var(--color-accent) 25%, transparent);
   stroke-width: 3;
   stroke-linecap: round;
 }
