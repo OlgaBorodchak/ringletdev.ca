@@ -11,6 +11,7 @@ import {
 import { initChat } from './chat.js'
 import { switchTheme } from './switch.js'
 import { initConsent } from './consent.js'
+import { ringlet } from './ringlet.js'
 
 initNavbar()
 revealPage()
@@ -23,3 +24,4 @@ headingsRevealAnimation()
 initChat()
 switchTheme()
 initConsent()
+ringlet()

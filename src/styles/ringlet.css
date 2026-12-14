@@ -1,0 +1,18 @@
+.ringlet {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.ringlet-path {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.ringlet-head {
+  fill: var(--color-accent);
+}
